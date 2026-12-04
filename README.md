@@ -54,9 +54,9 @@ const tveit = {
 
 | | Project | What it does | Built with |
 | :-: | --- | --- | --- |
-| 🔑 | **JWT Inspector** 🆕 | Decode, audit and verify JSON Web Tokens locally: catches alg:none, guessable secrets, header injection and leaked sensitive data. | JavaScript · Web Crypto |
-| 🕵️ | **Log Threat Hunter** 🆕 | Finds brute force, password spraying, scanners, SQL injection and Log4Shell in SSH and web server logs, right in the browser. | JavaScript · SVG |
-| 🛡️ | **Security Headers Grader** 🆕 | Grades a site's HTTP security headers from A+ to F and writes copy-paste fixes for nginx, Apache, Express and Netlify. | JavaScript · OWASP guidance |
+| 🔑 | **JWT Inspector** | Decode, audit and verify JSON Web Tokens locally: catches alg:none, guessable secrets, header injection and leaked sensitive data. | JavaScript · Web Crypto |
+| 🕵️ | **Log Threat Hunter** | Finds brute force, password spraying, scanners, SQL injection and Log4Shell in SSH and web server logs, right in the browser. | JavaScript · SVG |
+| 🛡️ | **Security Headers Grader** | Grades a site's HTTP security headers from A+ to F and writes copy-paste fixes for nginx, Apache, Express and Netlify. | JavaScript · OWASP guidance |
 | ✦ | **Claude Assistant** | My own AI chat assistant on the Claude API, with streaming replies and a local server that keeps the API key off the browser. | Node.js · Claude API |
 | 🚀 | **Space Shooter** | A neon canvas arcade shooter with enemy waves, power-ups, combos and a boss fight every five waves. | JavaScript · Canvas · Web Audio |
 | 📝 | **Markdown Notes** | A notes app with live Markdown preview, tags, search and pinned notes, stored in the browser's IndexedDB. | JavaScript · IndexedDB · DOMPurify |
